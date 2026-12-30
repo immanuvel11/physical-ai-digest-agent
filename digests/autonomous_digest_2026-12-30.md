@@ -1,34 +1,33 @@
-**Industry Headlines (12‑Dec‑2026)**
+**Industry Highlights – 30 Dec 2026**  
 
-- **Robbyant Secures $900 M in China’s Largest Physical‑AI Fundraise Yet**  
-  *The Scoop:* Chinese startup Robbyant closed a record $900 million Series C, the biggest Physical‑AI round in the country.  
-  *Why It Matters:* The capital will accelerate mass‑produced humanoid service robots, pushing the sector from prototyping to scalable deployment.  
-  *Link:* https://finance.yahoo.com/technology/ai/articles/robbyant-raises-900-million-china-160140624.html  
+- **“Physical Intelligence Lands $1.5 B to Build AI‑Powered Robot Brains”**  
+  - **The Scoop:** The robotics startup Physical Intelligence closed a $1.5 B round, valuing it at $20.6 B.  
+  - **Why It Matters:** Its new “robot‑brain” architecture lets robots learn and execute complex, long‑horizon physical tasks—crucial for factories, logistics hubs, and service robots.  
+  - **Link:** https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/
 
-- **Physical AI’s “Great Re‑Rating”: Cash Flow Beats Hardware in Humanoid Boom**  
-  *The Scoop:* A new industry report shows revenue from Physical‑AI hardware is overtaking software, marking a pivotal shift in the market.  
-  *Why It Matters:* Hardware‑centric earnings mean faster iteration cycles and more robust, field‑ready robots for factories and homes.  
-  *Link:* https://www.wboc.com/online_features/press_releases/physical-ais-great-re-rating-value-migrates-to-hardware-as-cash-flow-becomes-king/article_2e05c831-f774-5759-bdcb-da0661a4474d.html  
+- **“Physical AI Market to Hit $3.21 B by 2032, Powered by Industrial Inspection Demand”**  
+  - **The Scoop:** Market analysts project the Physical AI for industrial inspection and robotic intervention market to grow at 24.3 % CAGR, reaching $3.21 B in 2032.  
+  - **Why It Matters:** Rapid growth signals widening adoption of AI‑driven physical inspection and intervention across manufacturing, mining, and energy—boosting uptime and safety.  
+  - **Link:** https://markets.businessinsider.com/news-release/2026/12/23/3426982/28124/en/physical-ai-for-industrial-inspection-and-robotic-intervention-market-2027-2032-labor-shortages-and-predictive-maintenance-drive-24-34-cagr-to-usd-3-21-billion-r5bup6
 
-- **CES 2027 Gears Up to Showcase “Physical‑AI” – From Robotaxis to AI‑Wearables**  
-  *The Scoop:* CES will feature the first wave of Physical‑AI products, including autonomous robot taxis, intelligent exoskeletons, and AI‑powered wearable assistants.  
-  *Why It Matters:* These demos signal mainstream adoption and open new revenue streams for robotics and AI firms worldwide.  
-  *Link:* https://www.investors.com/news/technology/ces-2027-physical-ai-robotaxis-ai-wearables/  
+- **“Zoomlion Unveils Ground‑Level Physical AI at Bauma China 2026”**  
+  - **The Scoop:** Heavy‑industry giant Zoomlion showcased integrated AI‑enabled construction solutions, demonstrating autonomous site inspections and adaptive robotic handling.  
+  - **Why It Matters:** Real‑world demos of AI‑powered construction robots hint at the next wave of automation on civil‑engineering sites, reducing labor costs and improving safety.  
+  - **Link:** https://www.msn.com/en-ph/news/other/zoomlion-showcases-integrated-solutions-and-advances-physical-ai-applications-at-bauma-china-2026/ar-AA2iBEy3?ocid=BingNewsVerp
 
+**Cutting‑Edge Papers on ArXiv (December 2026)**  
 
-**Cutting‑Edge arXiv Papers (Dec 2026)**
+- **“MixWorld: Sim‑and‑Real Co‑Training for Robotic World Models”**  
+  - **The Scoop:** MixWorld blends large‑scale simulated data with limited real‑world robot trajectories to train more robust action‑conditioned world models.  
+  - **Why It Matters:** Enables robots to anticipate off‑nominal events (e.g., missed grasps, object contacts) in real environments, accelerating safe deployment.  
+  - **Link:** http://arxiv.org/abs/2612.47093v1
 
-- **“eRFFKooP: Interpretable Equivariant RL for Zero‑Shot Locomotion”**  
-  *The Scoop:* Introduces an equivariant random‑Fourier‑feature Koopman model that cuts training time by 11 % and boosts zero‑shot transfer on real quadrupeds.  
-  *Why It Matters:* Faster, data‑efficient learning translates to cheaper, quicker deployment of legged robots in unstructured environments.  
-  *Link:* http://arxiv.org/abs/2612.46728v1  
+- **“When and How to Apply Visual Instructions for Vision‑Language‑Action Models”**  
+  - **The Scoop:** The paper shows that live visual markers (bounding boxes, masks) on camera feeds dramatically improve policy performance over language alone.  
+  - **Why It Matters:** Low‑cost visual instruction overlays can boost robot reliability in dynamic settings, making vision‑language interfaces practical for industry.  
+  - **Link:** http://arxiv.org/abs/2612.46896v1
 
-- **“OmniTree: Conflict‑Driven Expert Tree for Humanoid Whole‑Body Motion Tracking”**  
-  *The Scoop:* A teacher‑student framework that eliminates cross‑motion optimization conflicts, achieving near‑complete coverage of 20,000+ motion clips on the Unitree G1.  
-  *Why It Matters:* Enables a single policy to master diverse, challenging whole‑body behaviors, a major step toward truly versatile humanoids.  
-  *Link:* http://arxiv.org/abs/2612.46645v1  
-
-- **“ECoRetarget: Edge‑Based Coordinated Retargeting for Real‑Time Humanoid Manipulation”**  
-  *The Scoop:* Edge‑weighted receding‑horizon optimization reduces wrist‑pose errors by up to 17.7 % during manipulation tasks on the Unitree G1.  
-  *Why It Matters:* Improved retargeting fidelity means robots can reliably interact with complex objects in real‑world settings, boosting industrial adoption.  
-  *Link:* http://arxiv.org/abs/2612.46631v1  
+- **“Interpretable and Efficient Equivariant State Representations for Locomotion Policies”**  
+  - **The Scoop:** Introducing eRFFKooP, a Koopman‑based RL pipeline that uses equivariant features to reduce sample needs and training time for legged robots.  
+  - **Why It Matters:** Faster, data‑efficient training means real‑world quadrupeds and bipeds can learn complex locomotion tasks in a fraction of the time, speeding hardware rollout.  
+  - **Link:** http://arxiv.org/abs/2612.46728v1
